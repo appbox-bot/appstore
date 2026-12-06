@@ -18,6 +18,7 @@
     {
       "name": "云影视",
       "description": "在线视频app，涵盖各大网盘超清视频资源，绕过会员网速限制，需要登录自己的网盘账号",
+      "preview": "https://codeberg.org/pancloud/media/raw/branch/main/IMG_3133.jpg",
       "links": {
         "Android": "https://codeberg.org/pancloud/apk/raw/branch/main/%E4%BA%91%E5%BD%B1%E8%A7%86.apk"
       }
@@ -47,6 +48,7 @@
     {
       "name": "ACG HD",
       "description": "二次元壁纸聚合app，涵盖了外网主流站点图片",
+      "preview": "https://codeberg.org/pancloud/media/raw/branch/main/IMG_3134.jpg",
       "links": {
         "Android": "https://www.pgyer.com/RNxAzEK2"
       }
