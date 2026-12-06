@@ -3,6 +3,7 @@
     {
       "name": "小黄果",
       "description": "短剧app，包含ai短剧、漫剧、真人剧等类型",
+      "preview": "https://codeberg.org/pancloud/media/raw/branch/main/QQ_2026-12-06_21-36-34.png",
       "links": {
         "Android": "https://codeberg.org/pancloud/apk/raw/branch/main/huangguoai.apk"
       }
